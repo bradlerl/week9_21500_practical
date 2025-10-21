@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candy Storet</title>
+    <script src="candy.js" defer></script>
+</head>
+<body>
+    <header>Catie's Candy</header>
+    <div class="wrapper">
+        <div class="inventory"></div>
+        <div class="selection">
+            <h2>What Would You Like to Do?</h2>
+            <ul>
+                <li>CREATE a Candy - C</li>
+                <li>READ the details for a Candy - R</li>
+                <li>UPDATE the details of a Candy - U</li>
+                <li>DELETE a Candy - D</li>
+            </ul>
+            <input type="text" id="choice" name="choice" maxLength="1" size="1"></input>
+            <button onclick="act()">Submit your choice of action</button>
+        </div>
+    </div>
+</body>
+</html>
